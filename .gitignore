@@ -1,12 +1,4 @@
 .gradle
-.env
-.env.*
-local.properties
-*.db
-*.sqlite
-*.log
-Thumbs.db
-Desktop.ini
 build/
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/

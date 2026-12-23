@@ -1,6 +1,5 @@
 plugins {
     kotlin("jvm") version "2.4.20"
-    application
 }
 
 group = "org.example"
@@ -20,9 +19,4 @@ kotlin {
 
 tasks.test {
     useJUnitPlatform()
- 
-}
-
-application {
-    mainClass.set("MainKt")
 }
